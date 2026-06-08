@@ -1,16 +1,80 @@
-# React + Vite
+# 🛍️ Luxoria Paris
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fictional luxury e-commerce landing page built with React — practice project focused on premium UI design, carousel integration and responsive layout.
 
-Currently, two official plugins are available:
+## 🛠️ Technologies
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React (Vite)
+- CSS3
+- [Swiper.js](https://swiperjs.com/) — hero banner carousel
+- [Remix Icons](https://remixicon.com/)
 
-## React Compiler
+## 📁 Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+luxoria/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+└── package.json
+```
 
-## Expanding the ESLint configuration
+## 🚀 How to Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/your-username/luxoria.git
+cd luxoria
+npm install
+npm run dev
+```
+
+## ✨ Features
+
+- Top announcement bar
+- Responsive header with location, search, account and cart buttons
+- Bottom nav with hamburger menu for mobile
+- Hero banner with Swiper.js fade carousel (3 slides)
+- Features bar (exclusive service, premium delivery, luxury samples, secure payment)
+- Exclusive collections grid (Perfumes, Jewelry, Fashion, Beauty)
+- "Luxoria Selection" product carousel with wishlist and cart buttons
+- Newsletter subscription footer with social media and SSL security badges
+
+## 🎯 What I Practiced
+
+- React component structure and composition
+- Swiper.js integration with fade effect
+- Premium/luxury UI design patterns
+- Responsive header with multi-level navigation
+- CSS for high-end aesthetic (spacing, typography, layout)
+
+---
+
+## 🇧🇷 Português
+
+Landing page de e-commerce de luxo fictício desenvolvida com React como projeto de prática.
+
+### Tecnologias
+
+- React com Vite, CSS3, Swiper.js, Remix Icons
+
+### Como rodar
+
+```bash
+npm install
+npm run dev
+```
+
+### O que pratiquei
+
+- Estrutura e composição de componentes React
+- Integração do Swiper.js com efeito fade
+- Design de UI premium/luxo
+- Header responsivo com navegação multinível
+- CSS para estética sofisticada
+
+---
+
+*Project developed for learning purposes.*
