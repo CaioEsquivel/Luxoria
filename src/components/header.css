@@ -1,0 +1,214 @@
+
+:root{
+    --color-primary: #d4af37;
+    --color-primary-light: #e8c766;
+    --color-primary-dark: #a8851f;
+
+    --color-bg: #0f0f0f;
+    --color-bg-secondary: #181818;
+    --color-bg-card: #222222;
+
+    --color-surface: #2a2a2a;
+
+    --color-text: #f5f5f5;
+    --color-text-secondary: #bdbdbd;
+    --color-text-muted: #8a8a8a;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --color-border: rgba(212, 175, 55, 0.15);
+    --color-border-hover: rgba(212, 175, 55, 0.4);
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4.5rem;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+    
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--color-bg);
+}
+
+.top-announcement{
+    width: 100%;
+}
+.announcement-container{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text);
+    text-transform: uppercase;
+    gap: 50px;
+    background-color: var(--color-surface);
+}
+.announcement-container span{
+    font-size: var(--fs-xs);
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+.announcement-container i{
+    font-size: var(--fs-md);
+}
+
+
+.top-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    color: var(--color-text);
+}
+
+
+.header-local i{
+    font-size: var(--fs-lg);
+    
+}
+.header-local{
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 1;
+    gap: 5px;
+    font-size: var(--fs-xs);
+}
+.header-local a{
+    font-weight: 600;
+    color: var(--color-text);
+}
+.header-local > button{
+    background-color: transparent;
+    color: var(--color-text);
+    font-size: var(--fs-lg);
+    display: none;
+    font-weight: 800;
+    cursor: pointer;
+    padding: 10px;
+}
+
+
+.header-logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    letter-spacing: 5px;
+}
+.header-logo h1{
+    font-family: var(--font-title);    
+    font-size: var(--fs-xl);
+}
+.header-logo h3{
+    font-family: var(--font-title);    
+    font-size: var(--fs-md);
+}
+
+
+.header-function{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    justify-content: flex-end;
+}
+.header-function button{
+    background-color: transparent;
+    color: var(--color-text);
+    padding: 10px;
+}
+.header-function i{
+    font-size: var(--fs-lg);
+}
+.header-search, .header-account{
+    font-size: var(--fs-xs);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.header-bag{
+    position: relative;
+}
+.header-bag span{
+    position: absolute;
+    bottom: 100%;
+    transform: translateY(50%);
+    left: 100%;
+    background-color: var(--color-text);
+    color: var(--color-black);
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.bottom-header{
+    width: 100%;
+}
+.bottom-header > nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.bottom-header > nav a{
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--fs-xs);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+
+
+
+@media (max-width: 860px) {
+    .header-search > span, .header-account > span{
+        display: none;
+    }
+    
+}
+@media (max-width: 720px) {
+    .header-local > button{
+        display: block;
+    }
+    .header-local > i, .header-local > span{
+        display: none;
+    } 
+    .bottom-header{
+        display: none;
+    }
+    .announcement-container{
+    gap: 10px;
+}
+}
+@media (max-width: 620px) {
+    .announcement-container span{
+        font-size: 10px;
+        text-align: center;
+    }
+    .header-function{
+        gap: 0;
+    }
+@media (max-width: 480px) {
+    .header-function > button:nth-child(1), .header-function > button:nth-child(2){
+        display: none;
+    }
+}}

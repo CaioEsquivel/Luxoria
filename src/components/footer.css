@@ -1,0 +1,155 @@
+:root{
+    --color-primary: #d4af37;
+    --color-primary-light: #e8c766;
+    --color-primary-dark: #a8851f;
+
+    --color-bg: #0f0f0f;
+    --color-bg-secondary: #181818;
+    --color-bg-card: #222222;
+
+    --color-surface: #2a2a2a;
+
+    --color-text: #f5f5f5;
+    --color-text-secondary: #bdbdbd;
+    --color-text-muted: #8a8a8a;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --color-border: rgba(212, 175, 55, 0.15);
+    --color-border-hover: rgba(212, 175, 55, 0.4);
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4.5rem;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+    
+}
+footer{
+    display: grid;
+    grid-template-columns: 1fr 200px 300px;
+    background-color: #fff;
+    padding: 40px 60px;
+}
+.newsletterContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+}
+.newsletterContent{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+.newsletterContent > h3{
+    font-size: var(--fs-lg);
+    
+}
+.newsletterContent > span{
+    font-size: var(--fs-sm);
+    color: var(--color-surface);
+
+}
+.newsletterInput{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+.newsletterInput > input{
+    padding: 15px 15px;
+    background-color: var(--color-text-secondary);
+    width: 100%;
+    border: 1px solid transparent;
+    transition: all .2s ease;
+}
+.newsletterInput > input:focus{
+    border: 1px solid var(--color-bg);
+}
+.newsletterInput > button{
+    padding: 15px 25px;
+    min-width: 150px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    transition: all .2s ease;
+}
+.newsletterInput > button:hover{
+    background-color: var(--color-bg-card);
+    color: var(--color-text);
+
+}
+.socialmediaContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+.socialmediaContainer > i{
+    font-size: var(--fs-xl);
+    color: var(--color-bg);
+    transition: all .3s ease;
+}
+.socialmediaContainer > i:hover{
+    transform: translateY(-5px);
+}
+.securityContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.securityItem{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+    font-size: var(--fs-sm);
+}
+.securityItem > i{
+    font-size: var(--fs-xl);
+}
+@media (max-width:1200px) {
+    footer{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #fff;
+        padding: 40px 20px;
+    }
+    .socialmediaContainer{
+        justify-content: start;
+    }
+    .securityContainer{
+        justify-content: start;
+    }
+}
+@media (max-width:750px) {
+    .newsletterContainer{
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+}
+@media (max-width:420px) {
+    .newsletterInput{
+        flex-direction: column;
+        gap: 5px;
+    }
+    .newsletterInput > button{
+        width: 100%;
+    }
+    
+}

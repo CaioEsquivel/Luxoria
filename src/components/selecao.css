@@ -1,0 +1,211 @@
+:root{
+    --color-primary: #d4af37;
+    --color-primary-light: #e8c766;
+    --color-primary-dark: #a8851f;
+
+    --color-bg: #0f0f0f;
+    --color-bg-secondary: #181818;
+    --color-bg-card: #222222;
+
+    --color-surface: #2a2a2a;
+
+    --color-text: #f5f5f5;
+    --color-text-secondary: #bdbdbd;
+    --color-text-muted: #8a8a8a;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --color-border: rgba(212, 175, 55, 0.15);
+    --color-border-hover: rgba(212, 175, 55, 0.4);
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4.5rem;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+    
+}
+
+.selectionContainer{
+    background-color: var(--color-bg);
+    padding: 10px 0;
+}
+.selectionHeader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+}
+.selectionHeader > h2{
+    color: var(--color-text);
+    font-family: var(--font-title);
+    font-size: var(--fs-2xl);
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+.selectionHeader > a{
+    color: var(--color-text);
+    font-weight: 600;
+}
+.selectionHeader > a > i{
+    align-items: center;
+    margin-left: 10px;
+}
+.selectionContent{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,400px);
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    gap: 10px;
+}
+.selectionItem{
+    background: #705947;
+    background: linear-gradient(60deg, rgba(112, 89, 71, 1) 35%, rgba(43, 34, 33, 1) 81%);
+    height: 200px;
+    width: 400px;
+    padding: 10px 20px 10px 10px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+
+}
+.itemContent{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 200px;
+    height: 100%;
+    align-items: start;
+    justify-content: center;
+}
+.itemContent > h3{
+    color: var(--color-text);
+    font-size: var(--fs-md);
+    font-weight: 400;
+    font-family: var(--font-body);
+
+}
+.itemContent > p{
+    color: var(--color-text);
+    font-family: var(--font-title);
+    font-size: var(--fs-lg);
+    font-weight: 500;
+}
+.itemContent > span{
+    padding-top: 10px;
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: var(--fs-md);
+}
+.selectionItem > img{
+    max-height: 100%;
+    object-fit: cover;
+    object-position: center;
+    max-width: 180px;
+}
+.itemButton{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: space-between;
+    height: 100%;
+    padding: 20px 0;
+}
+.itemButton > i{
+    font-size: var(--fs-2xl);
+    color: var(--color-text);
+    transition: all .3s ease;
+
+}
+.itemButton > i:hover{
+    color: var(--color-primary-light);
+
+}
+.headerToggle{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.headerToggle > i{
+    color: var(--color-text);
+    font-size: var(--fs-2xl);
+    border: 1px solid var(--color-bg-card);
+    padding: 0 10px;
+    border-radius: 999px;
+    background-color: var(--color-bg);
+    transition: all .3s ease;
+}
+.headerToggle > i:hover{
+    color: var(--color-bg);
+    font-size: var(--fs-2xl);
+    border: 1px solid var(--color-bg-card);
+    padding: 0 10px;
+    background-color: var(--color-text);
+    border-radius: 999px;
+    border: 1px solid transparent;
+}
+@media (max-width: 750px) {
+    .selectionHeader > h2{
+        font-size: var(--fs-lg);
+    }
+    .headerToggle > i{
+        font-size: var(--fs-xl);
+
+    }
+    .headerToggle > i:hover{
+        font-size: var(--fs-xl);
+
+    }
+}
+@media (max-width: 500px) {
+    .selectionItem{
+        width: 100%;
+    }
+    .selectionItem > img{
+        width: 100%;
+        height: auto;
+    }
+    .itemButton > i{
+        font-size: var(--fs-xl);
+    }
+    .selectionContent {
+        grid-template-columns: 1fr; 
+    }
+    .selectionContent{
+        align-items: center;
+        justify-items: center;
+        width: 100%;
+    }
+}
+@media (max-width: 450px) {
+    .selectionItem{
+        flex-direction: column;
+        height: 100%;
+    }
+    .itemContent{
+        width: 100%;
+        text-align: center;
+    }
+    .itemContent > h3, .itemContent > p, .itemContent > span{
+        width: 100%;
+    }
+    .itemButton{
+        width: 100%;
+        flex-direction: row;
+        padding: 0 40px;
+    }
+    .selectionItem{
+        border-radius: 20px;
+    }
+}

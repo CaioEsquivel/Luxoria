@@ -1,0 +1,209 @@
+:root{
+    --color-primary: #d4af37;
+    --color-primary-light: #e8c766;
+    --color-primary-dark: #a8851f;
+
+    --color-bg: #0f0f0f;
+    --color-bg-secondary: #181818;
+    --color-bg-card: #222222;
+
+    --color-surface: #2a2a2a;
+
+    --color-text: #f5f5f5;
+    --color-text-secondary: #bdbdbd;
+    --color-text-muted: #8a8a8a;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --color-border: rgba(212, 175, 55, 0.15);
+    --color-border-hover: rgba(212, 175, 55, 0.4);
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4.5rem;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+    
+}
+
+.banner-container{
+    height: 500px;
+    background-color: var(--color-bg-secondary);
+    position: relative;
+}
+.banner-content{
+    position: absolute;
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: start;
+    color: var(--color-text);
+    z-index: 1;
+}
+.banner-content > span{
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: var(--fs-sm);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    
+}
+.banner-content > h1{
+    font-family: var(--font-title);
+    font-size: var(--fs-3xl);
+    width: 500px;
+    font-weight: 500;
+}
+.banner-content > h3{
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: var(--fs-md);
+    width: 300px;
+    
+}
+.banner-content > button{
+    background-color: var(--color-text);
+    padding: 15px 40px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: fit-content;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+.banner-content > button:hover{
+    background-color: var(--color-text-secondary);
+}
+.banner-content > button > i{
+    margin-left: 10px;
+}
+.banner-container > img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.banner-container::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #0f0f0f 20%, #0f0f0f00 100%);
+}
+.banner-number{
+    position: absolute;
+    left: calc(10% + var(--index) * 5px);
+    bottom: 15px;
+    color: var(--color-text);
+    
+    margin-bottom: 5px;
+    z-index: 2;
+}
+.banner-number > span{
+    font-family: var(--font-title);
+
+}
+.swiper-scrollbar {
+    background: rgba(255, 255, 255, 0.2);
+    height: 10px !important;
+    bottom: 0 ;
+    width: 200px !important;
+    left: 10% !important;
+    border: 1px solid white;
+}
+
+
+.swiper-scrollbar-drag {
+    background: #ffffff !important;
+    border-radius: 2px  !;
+}
+@media (max-width: 700px) {
+    
+    .banner-container::after {
+        background: linear-gradient(180deg, #0f0f0fab 0%, #0f0f0f91 5%,#0f0f0fa8 90%,#0f0f0f 100%);
+    }
+    .swiper-scrollbar {
+        left: 50% !important;
+        transform: translateX(-50%);
+        bottom: 15px !important;
+    }
+    .banner-number{
+        transform: translateX(-50%);
+        position: absolute;
+        left: calc(36% + var(--index) * 5px);
+        bottom: 25px;
+        color: var(--color-text);
+
+        
+        margin-bottom: 5px;
+        z-index: 2;
+    }
+    .banner-content > span{
+        text-shadow: 0 2px 12px rgba(255, 255, 255, 0.2);
+        
+    }
+    .banner-content > h1{
+       text-shadow: 0 2px 12px rgba(255, 255, 255, 0.2);
+    }
+    .banner-content > h3{
+        
+        text-shadow: 0 2px 12px rgba(255, 255, 255, 0.2);
+    }
+}
+@media (max-width: 600px) {
+    
+    .banner-container::after {
+        background: linear-gradient(180deg, #0f0f0fab 0%, #0f0f0f91 5%,#0f0f0fa8 90%,#0f0f0f 100%);
+    }
+    .swiper-scrollbar {
+        left: 50% !important;
+        transform: translateX(-50%);
+        bottom: 15px !important;
+    }
+    .banner-number{
+        transform: translateX(-50%);
+        position: absolute;
+        left: calc(20% + var(--index) * 5px);
+        bottom: 25px;
+        color: var(--color-text);
+
+        display: none;
+        margin-bottom: 5px;
+        z-index: 2;
+    }
+    .banner-content > span{
+        width: 100%;
+    }
+    .banner-content > h1{
+        font-size: var(--fs-3xl) ;
+        width: 100%;
+    }
+    .banner-content > h3{
+        width: 100%;
+        
+    }
+    .banner-content{
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translateY(-50%) translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0 20px;
+        gap: 20px;
+        text-align: center;
+
+        color: var(--color-text);
+        z-index: 1;
+    }
+}

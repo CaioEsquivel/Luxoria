@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+}
+:root{
+    --color-primary: #d4af37;
+    --color-primary-light: #e8c766;
+    --color-primary-dark: #a8851f;
+
+    --color-bg: #0f0f0f;
+    --color-bg-secondary: #181818;
+    --color-bg-card: #222222;
+
+    --color-surface: #2a2a2a;
+
+    --color-text: #f5f5f5;
+    --color-text-secondary: #bdbdbd;
+    --color-text-muted: #8a8a8a;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --color-border: rgba(212, 175, 55, 0.15);
+    --color-border-hover: rgba(212, 175, 55, 0.4);
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4.5rem;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+    
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow-x:hidden ;
+    background-color: var(--color-bg);
+  
+}
